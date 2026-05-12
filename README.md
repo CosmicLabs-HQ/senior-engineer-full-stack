@@ -12,14 +12,14 @@ Cosmic Labs is hiring a  full-stack engineer to work across our hardware intelli
 
 ## What You'll Do
 
-Maintain and extend Cosmic's product surfaces in TypeScript, React, and Next.js
-Ship new features and capabilities across the full stack
-Design and implement responsive interfaces for technically sophisticated users
-Integrate AI agents, RAG pipelines, and MCP-style context flows into product workflows
-Develop and maintain backend services and APIs that connect hardware telemetry, agents, and UI
-Implement real-time visualizations over streaming hardware data
-Work down the stack when needed, eg networking, terminals, system calls, infrastructure, deployment, debugging across layers
-Collaborate closely with systems engineers on the data and orchestration layers
+- Maintain and extend Cosmic's product surfaces in TypeScript, React, and Next.js
+- Ship new features and capabilities across the full stack
+- Design and implement responsive interfaces for technically sophisticated users
+- Integrate AI agents, RAG pipelines, and MCP-style context flows into product workflows
+- Develop and maintain backend services and APIs that connect hardware telemetry, agents, and UI
+- Implement real-time visualizations over streaming hardware data
+- Work down the stack when needed, eg networking, terminals, system calls, infrastructure, deployment, debugging across layers
+- Collaborate closely with systems engineers, infrastructure engineers, and customers
 
 ## What You Bring
 Strong experience with:
