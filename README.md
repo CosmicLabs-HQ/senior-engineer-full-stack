@@ -12,7 +12,7 @@ Cosmic Labs is hiring a  full-stack engineer to work across our hardware intelli
 
 ## What You'll Do
 
-- Maintain and extend Cosmic's product surfaces in TypeScript, React, and Next.js
+- Maintain and extend Cosmic's product surfaces in TypeScript, React, electron, and Next.js
 - Ship new features and capabilities across the full stack
 - Design and implement responsive interfaces for technically sophisticated users
 - Integrate AI agents, RAG pipelines, and MCP-style context flows into product workflows
