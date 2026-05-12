@@ -1,4 +1,4 @@
-# Senior Full-Stack Engineer
+# Full-Stack Engineer
 
 **Location:** San Francisco (Onsite)  
 **Type:** Full-time  
@@ -8,77 +8,58 @@
 
 ## About the Role
 
-Cosmic Labs is hiring a senior full-stack engineer to build the user-facing experience and application layer of our hardware-aware desktop environment and AI copilot for embedded and network engineers.
-
-This role is focused on the upper stack: desktop app, interfaces, APIs, and integration of AI agents into everyday engineering workflows.
-
----
+Cosmic Labs is hiring a  full-stack engineer to work across our hardware intelligence platform, serving data center, critical infrastructure, and HPC environments. This role is about maintaining and improving our product, shipping new features and capabilities, and extending the platform across the stack: applications, APIs, AI integration, and the layers underneath that connect to real hardware.
 
 ## What You'll Do
 
-- Build and maintain the Spades desktop application (Electron + TypeScript + React)
-- Design and implement clean, responsive interfaces
-- Integrate AI agents and MCP-style context flows into the product experience
-- Develop backend services and APIs in Python to connect hardware, agents, and UI
-- Implement real-time visualizations
-- Collaborate closely with systems and embedded engineers
-- Help define product behavior, UX patterns, and engineering best practices
-
----
+Maintain and extend Cosmic's product surfaces in TypeScript, React, and Next.js
+Ship new features and capabilities across the full stack
+Design and implement responsive interfaces for technically sophisticated users
+Integrate AI agents, RAG pipelines, and MCP-style context flows into product workflows
+Develop and maintain backend services and APIs that connect hardware telemetry, agents, and UI
+Implement real-time visualizations over streaming hardware data
+Work down the stack when needed, eg networking, terminals, system calls, infrastructure, deployment, debugging across layers
+Collaborate closely with systems engineers on the data and orchestration layers
 
 ## What You Bring
+Strong experience with:
+- JavaScript/TypeScript, React, Next.js, and modern front-end patterns
+- APIs and backend services
+- Building and maintaining real applications end-to-end — not AI-assisted prototypes, but production systems you've owned, debugged, and extended over time
 
-**Strong experience with:**
-
-- JavaScript/TypeScript, React, and modern front-end patterns
-- Electron or similar desktop frameworks
-- Python-based APIs and backend services
-- Building developer tools or technically sophisticated user interfaces
-
-**Required:**
-
-- Experience integrating AI, LLMs, or agent systems into products
-
-**Bonus:**
-
-- Familiarity with Linux, terminals, or embedded interfaces
-
----
+## Required:
+- Hands-on experience integrating AI, LLMs, or agent systems into shipped products
+- Practical experience with retrieval-augmented generation, context management, memory systems, and fine-tuning workflows
+- Some level of experience with infrastructure or hardware — networking, OS internals, deployment, or working close to physical systems
+- Demonstrated ability to maintain non-trivial codebases with deep understanding of what your code actually does (ie, not just vibe coder)
+- Experience releasing and maintaining products in production and critical environments
+- Familiarity with Linux internals, terminals, or low-level system interfaces
+- Experience running and debugging desktop or local applications 
 
 ## What We're Looking For
-
 - Strong product sense and attention to UX for technical users
-- Ability to work across front-end and back-end with a focus on delivering polished experiences
+- Genuine engineering depth — comfortable reading code, reasoning about systems, and debugging across layers, not reliant on AI to produce work you can't explain
 - Motivation to work in a fast-paced, high-intensity startup environment
-- Comfort owning large product surfaces end-to-end and iterating quickly with users
+- Comfort owning large product surfaces and iterating quickly with users
 - Excitement about extreme agency and building cracked tools with a cracked team
 - Highly collaborative
 
-**Requirements:**
-
-- Master's or PhD in Computer Science, Electrical Engineering, Computer Engineering, or equivalent (currently pursuing is also acceptable)
+## Requirements
+- BS (bonus Master's) Computer Science, Electrical Engineering, Computer Engineering, or equivalent 
 - Willingness to work startup hours, in-person (weekends included) at our San Francisco office
-- Work authorization in the United States
+- Existing work authorization in the United States. We are not able to sponsor visas at this time.
 
----
-
-## Why Join
-
-We're building the intelligence layer for hardware — real-time systems that control physical machines with zero tolerance for latency or failure.
-
-**What we offer:**
-
-- Highly competitive salary and meaningful equity
+## What we offer:
+- Highly competitive salary 
 - Ownership over key product surfaces used daily by top-tier engineers
-- A chance to define how AI, agents, and hardware-aware tooling come together in a single environment
-- Close collaboration with a deeply technical founding team working on ambitious problems
+- Close collaboration with a deeply technical founding team working on insanely ambitious problems
 
 ---
 
 ## How to Apply
 
 **Email:** team@cosmiclabs.io   
-**Subject line:** `Senior Full-Stack Engineer / [Your Name]`
+**Subject line:** `Full-Stack Engineer / [Your Name]`
 
 **Include in your email:**
 
