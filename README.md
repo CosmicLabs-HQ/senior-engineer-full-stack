@@ -6,13 +6,9 @@
 
 ---
 
-## About the Role
-
-Cosmic Labs is hiring a  full-stack engineer to work across our hardware intelligence platform, serving data center, critical infrastructure, and HPC environments. This role is about maintaining and improving our product, shipping new features and capabilities, and extending the platform across the stack: applications, APIs, AI integration, and the layers underneath that connect to real hardware.
-
 ## What You'll Do
 
-- Maintain and extend Cosmic's product surfaces in TypeScript, React, electron, and Next.js
+- Maintain and extend product surfaces in TypeScript, React, electron, and Next.js
 - Ship new features and capabilities across the full stack
 - Design and implement responsive interfaces for technically sophisticated users
 - Integrate AI agents, RAG pipelines, and MCP-style context flows into product workflows
@@ -38,7 +34,7 @@ Strong experience with:
 
 ## What We're Looking For
 - Strong product sense and attention to UX for technical users
-- Genuine engineering depth — comfortable reading code, reasoning about systems, and debugging across layers, not reliant on AI to produce work you can't explain
+- Genuine engineering depth. Comfortable reading code, reasoning about systems, and debugging across layers, not reliant on AI to produce work you can't explain
 - Motivation to work in a fast-paced, high-intensity startup environment
 - Comfort owning large product surfaces and iterating quickly with users
 - Excitement about extreme agency and building cracked tools with a cracked team
