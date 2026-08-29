@@ -1,4 +1,4 @@
-# Full-Stack Engineer
+# Member of Technical Staff, Full-Stack Engineer
 
 **Location:** San Francisco (Onsite)  
 **Type:** Full-time  
